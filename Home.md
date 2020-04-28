@@ -33,3 +33,14 @@
 2. 각자 개발할 목록 할당
 
 3. 회고(나 요고요고 했다, 뭐가 어려웠다, 문제가 있다...)
+
+
+### 기타 사용 library
+
+- lombok
+  - getter
+  - builder
+
+- 문서화
+  - google docs
+  - Spring REST docs
