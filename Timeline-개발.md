@@ -1,5 +1,5 @@
 - 개발 진행
-  - 배 지훈 [https://github.com/BaeJi77]
+    - [배 지훈](https://github.com/BaeJi77)
 
 - 기능
     1. 사용자가 자신이 참가했던 방탈출과 관련해서 타임라인 작성
