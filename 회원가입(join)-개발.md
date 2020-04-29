@@ -5,7 +5,6 @@
     0. 회원가입에 필요한 정보 입력(이름,이메일,패스워드) 
     1. 이메일 중복 확인
     2. 회원가입
-    3. 로그인
     
 - API
     1. POST /user/exists
@@ -47,8 +46,3 @@
             "apiToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJVU0VSX1JPTEUiXSwiaXNzIjoiYmFuZ3N0YWdyYW1fc2VydmVyIiwibmFtZSI6Iuq5gO2aqOynhCIsImlhdCI6MTU4ODE1MDI5NywidXNlcktleSI6MSwiZW1haWwiOiJzYTgzMzU5MUBnbWFpbC5jb20ifQ.bUsLLeK9ihqQw82_28RbgI_Zt0TH4eurPMaRQWRE3VBtr2cbCHNc7-Jpl9IUwMzWgCZjAOMGtfhtHPoGQZmiLw"
         }
         ```
-     
-     3. POST /user/login
-        - Request
-        
-        - Response  
