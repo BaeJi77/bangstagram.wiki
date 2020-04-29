@@ -8,7 +8,7 @@
     3. 로그인
     
 - API
-    1. POST /api/user/exists
+    1. POST /user/exists
         - Request
        ```
        {    
@@ -22,7 +22,7 @@
        }
        ```
     
-    2. POST /api/user/join
+    2. POST /user/join
         - Request 
         ```
         {    
@@ -48,7 +48,7 @@
         }
         ```
      
-     3. POST /api/user/login
+     3. POST /user/login
         - Request
         
         - Response  
