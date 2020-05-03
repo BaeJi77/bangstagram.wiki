@@ -29,6 +29,7 @@
             "apiToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJVU0VSX1JPTEUiXSwiaXNzIjoiYmFuZ3N0YWdyYW1fc2VydmVyIiwibmFtZSI6Iuq5gO2aqOynhCIsImlhdCI6MTU4ODE1MDI5NywidXNlcktleSI6MSwiZW1haWwiOiJzYTgzMzU5MUBnbWFpbC5jb20ifQ.bUsLLeK9ihqQw82_28RbgI_Zt0TH4eurPMaRQWRE3VBtr2cbCHNc7-Jpl9IUwMzWgCZjAOMGtfhtHPoGQZmiLw"
         }
         ```
+
     1. GET /auth/naver
         - Request(네이버 로그인 URL리다이렉트)
         ```
