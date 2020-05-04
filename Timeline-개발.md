@@ -12,8 +12,8 @@
         - Request
 
         ```jsx
+        body:
         {
-        	"author": "Hoon",
         	"title": "이런거는 해야쥐",
         	"body": "~~~~ 넘 쉬움. 벗 스릴 만점",
         	"userId": 1,
@@ -28,7 +28,6 @@
 
         {
         	"id": 2
-        	"author": "Hoon",
         	"title": "이런거는 해야쥐",
         	"body": "~~~~ 넘 쉬움. 벗 스릴 만점",
         	"userId": 1,
@@ -49,6 +48,69 @@
         ```
 
     2. PUT /timelines/{timelineId}
-    3. DELETE /timelines/{timelineId}
-    4. GET /timelines/my-timeline
+        - Request
+
+        ```jsx
+        PathVariable: 3
+        Body: 
+        {
+        	"title": "new title"
+        	"body": "new body"
+        }
+        ```
+
+        - Response
+
+        ```jsx
+        {
+        	"id": 3
+        	"title": "이런거는 해야쥐",
+        	"body": "~~~~ 넘 쉬움. 벗 스릴 만점",
+        	"userId": 1,
+        	"roomId": 3,
+        	"links": [
+        		{
+        			"rel": "self",
+        			"method": "POST",
+        			"href": "https://api.bangstagram.com/timelines"
+        		},
+        		{
+        			"rel": "get"
+        			"method": "GET"
+        			"href": "https://api.bangstagram.com/timelines/3"
+        		}
+        	]
+        }
+        ```
+
+    3. GET /timelines/{userId}
+        - Request
+
+        ```jsx
+        PathVariable: 1
+        https://api.bangstagram.com/timelines/1
+        ```
+
+        - Response
+
+        ```jsx
+        {
+        	"userInfo": {
+        		...
+        	},
+        	"timelineList" : [
+        		{
+        			"id": 1,
+        			"title": "넘 쉬움",
+        			"body": "솔직히 나 혼자 해도 가능"
+        			"createdAt": "LoaclDateTime",
+        			"userId": 1,
+        			"roomId": 3
+        		},
+        		...
+        	]
+        }
+        ```
+
+    4. DELETE /timelines/{timelineId}
     5. (확장시) GET /timelines
