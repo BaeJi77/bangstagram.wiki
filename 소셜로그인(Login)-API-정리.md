@@ -1,3 +1,5 @@
+- Example url, 결과 정리입니다.
+
 NAVER
 --- 
 - 네이버 로그인 인증 요청 url
