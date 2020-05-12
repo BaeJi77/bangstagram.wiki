@@ -26,8 +26,8 @@
         ```
         {    
             "name":"이순신",
-            "loginEmail":"test@gmail.com"
-            "loginPassword":"test1234"
+            "email":"test@gmail.com"
+            "password":"test1234"
         }
        ```
        
