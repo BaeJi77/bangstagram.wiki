@@ -114,3 +114,9 @@
 
     4. DELETE /timelines/{timelineId}
     5. (확장시) GET /timelines
+
+- 기능 확장
+  1.  댓글
+  2.  좋아요
+  3.  해쉬태그
+  4.  공유
