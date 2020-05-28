@@ -23,7 +23,9 @@ GET/POST
 https://nid.naver.com/oauth2.0/authorize?response_type=code&state=cd272c7f-50d6-4483-b1a3-9a937536a9d8&redirect_uri=http%3A%2F%2Flocalhost%3A9090%2Fauth%2Fnaver&client_id=XtF1W2Q5emLFga3N4wv0&oauth_os=&inapp_view=&locale=ko_KR&oauth_token=DfLaVWsB1QUNVeQJMq
 ```
 
-### 2. 네이버 로그인 인증 리다이렉트(소셜 로그인 API를 사용하기 위해 직접 작성한 부분)
+### 2. 네이버 로그인 인증 리다이렉트
+
+소셜 로그인 API를 사용하기 위해 직접 작성한 부분
 
 ✔ **요청**
 
