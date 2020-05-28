@@ -26,12 +26,27 @@ HTTP Header: Bearer {access_token}
 
 - 네이버 로그인API 조회 결과
 ```json
-{"access_token":"AAAAN2c3eL9iP4sBwJM9wbzr1l0P9DKfZVivn5oy92NY60yD-h-QDNGjOuCcWrALLvYHuVQp8OPJSyHOzTOwlTKAaMI","refresh_token":"HsipHcM6kCR2Y1aVCycrWz5QLRjh1NkLncqMTUiiItIzQC8ZF2kbZPObpRvhEipEGMBd0OLxkgtQP1ufFipYTxkS3joL3Dm6aF8hh610EgBeO8japqbThsrkeIXTJ3z3aHoF","token_type":"bearer","expires_in":"3600"}
+{
+  "access_token":"{access_token값}",
+  "refresh_token":"{refresh_token값}",
+  "token_type":"bearer ",
+  "expires_in":"3600"
+}
 ```
 
 - 네이버 프로필API 조회 결과
-```
-{"resultcode":"00","message":"success","response":{"id":"40264164","age":"20-29","email":"sa01747@naver.com","name":"김효진","birthday":"02-08"}}
+```json
+{
+  "resultcode":"00",
+  "message":"success",
+  "response":{
+    "id":"{id값}",
+    "age":"{연령층}",
+    "email":"{email아이디}",
+    "name":"{이름}",
+    "birthday":"{생일- 월,일}"
+  }
+}
 ```
 
 KAKAO
@@ -57,11 +72,38 @@ HTTP Header: Bearer {access_token}
 ```
 
 - 카카오 로그인API 조회 결과
-```
-{"access_token":"FDFYMYCDomDFdW2JWWIjG7YbZ-UYokMMPTJ1YQo9dZsAAAFx4zQWGA","token_type":"bearer","refresh_token":"WpqebKJmQi-0XwLtPAiyVRQ5Xt45QSrktZfN_Ao9dZsAAAFx4zQWFw","expires_in":21599,"scope":"account_email profile","refresh_token_expires_in":5183999}
+```json
+{
+    "access_token":"FDFYMYCDomDFdW2JWWIjG7YbZ-UYokMMPTJ1YQo9dZsAAAFx4zQWGA",
+    "token_type":"bearer","refresh_token":"WpqebKJmQi-0XwLtPAiyVRQ5Xt45QSrktZfN_Ao9dZsAAAFx4zQWFw",
+    "expires_in":21599,
+    "scope":"account_email profile",
+    "refresh_token_expires_in":5183999
+}
 ```
 
 - 카카오 프로필API 조회 결과
-```
-{"id":1350220810,"connected_at":"2020-05-04T08:12:19Z","properties":{"nickname":"hyojin","profile_image":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_640x640.jpg","thumbnail_image":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_110x110.jpg"},"kakao_account":{"profile_needs_agreement":false,"profile":{"nickname":"hyojin","thumbnail_image_url":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_110x110.jpg","profile_image_url":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_640x640.jpg"},"has_email":true,"email_needs_agreement":false,"is_email_valid":true,"is_email_verified":true,"email":"sa833591@gmail.com"}}
+```json
+{
+    "id":1350220810,
+    "connected_at":"2020-05-04T08:12:19Z",
+    "properties": {
+        "nickname":"hyojin",
+        "profile_image":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_640x640.jpg",
+        "thumbnail_image":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_110x110.jpg"
+    },
+    "kakao_account" : {
+        "profile_needs_agreement":false,
+        "profile":{
+            "nickname":"hyojin",
+            "thumbnail_image_url":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_110x110.jpg",
+            "profile_image_url":"http://k.kakaocdn.net/dn/KZHt1/btqzVqdjA46/42E5YKtaKo0d48KOaz2e80/img_640x640.jpg"
+         },
+        "has_email":true,
+        "email_needs_agreement":false,
+        "is_email_valid":true,
+        "is_email_verified":true,
+        "email":"sa833591@gmail.com"
+    }
+}
 ```
