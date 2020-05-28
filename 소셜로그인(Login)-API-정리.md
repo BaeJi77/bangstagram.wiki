@@ -139,7 +139,7 @@ GET http://localhost:9090/oauth/naver?code=i1JdPz2H5abJBQB18e&state=616e13a8-c39
 
 KAKAO
 ---
-네이버와 동일
+네이버와 비슷한 비지니스 로직 처리함.
 
 ### 1. 카카오 로그인 인증 요청
 ```
