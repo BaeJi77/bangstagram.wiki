@@ -10,15 +10,16 @@ Spring Security `WebSecurityConfigure.java`에 접근할 URL `permitAll` 하지 
 ### POSTMAN 에서 호출할 때
 
 1. jwt 토큰을 발급 받기
- - 회원가입
-회원가입 하여 사용자 생성
+    - 회원가입
+        회원가입 하여 사용자 생성
 
-![회원가입](https://drive.google.com/file/d/1ZlQrowy_TDiH0k8R5zjdABc_siJgUeLa/view?usp=sharing)
+        ![포스트맨 - 회원가입API](https://user-images.githubusercontent.com/18114790/84110592-1ab6ee80-aa60-11ea-84af-1e93b8b4fb6b.JPG)
 
- - 로그인
-로그인 하여 JwtToken 값 받기
 
-![로그인](https://drive.google.com/file/d/1zQ5PcjbGfbHLntKSHrR1zEGxv5w5QbTi/view?usp=sharing)
+     - 로그인
+        로그인 하여 JwtToken 값 받기
+
+        ![포스트맨 - 로그인API](https://user-images.githubusercontent.com/18114790/84110590-18ed2b00-aa60-11ea-92aa-d15f250f1c15.JPG)
 
 2. 자원 요청시 헤더에 담기
 
@@ -26,9 +27,8 @@ Spring Security `WebSecurityConfigure.java`에 접근할 URL `permitAll` 하지 
 
 | Header Key | Header Body |
 |:----------:|:----------:|
-| api_key | Bearer `발급된 jwtToken` |
+| api_key | Bearer `발급받은 jwtToken` |
 
-![jwtToken으로 자원요청](https://drive.google.com/file/d/1IeREGpUVJSPa549PK7flzGSpMhfx2U59/view?usp=sharing)
+![포스트맨 - 자원접근(타임라인) API](https://user-images.githubusercontent.com/18114790/84110591-1a1e5800-aa60-11ea-85c2-c94cc9fc481a.JPG)
 
 
-추가적인 내용 알게되면 추가할 예정!!
