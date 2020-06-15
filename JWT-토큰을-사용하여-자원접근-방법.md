@@ -39,4 +39,4 @@ public ResponseDto methodName(@RequestBody @Valid RequestDto requestDto,
 }
 ```
 Spring Security 3.2 이상부터 `@AuthenticationPrincipal` 어노테이션을 사용하여 Authentication 값을 가져올 수 있습니다.
-(여기서 Authentication은 Header에 담긴 jwtToken을 복호화하여 SecurityContext에 담겨있는 Authentication 입니다.)
+(여기서 Authentication은 Header에 담긴 jwtToken을 복호화하여 SecurityContext에 담겨있는 Authentication(인증된 사용자 정보) 입니다.)
