@@ -76,7 +76,7 @@ GET https://kauth.kakao.com/oauth/authorize?client_id={app_key}&redirect_uri={re
 
 ### 2. 카카오 로그인 인증 리다이렉트
 ```
-GET http://localhost:9090/oauth/kakao?code=i1JdPz2H5abJBQB18e
+GET http://localhost:9090/oauth/kakao?code={code}
 ```
 **성공시 User, JwtToken을 반환**
 
