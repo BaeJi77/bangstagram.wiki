@@ -1,6 +1,6 @@
 JWT 토큰을 사용하여 자원 접근
 --- 
-Spring Security `WebSecurityConfigure.java`에 접근할 URL `permitAll` 하지 않고 사용하는 방법
+Spring Security `WebSecurityConfigure.java`에 접근할 URL `permitAll` 하지 않고 자원 접근하는 방법입니다.
 
 ### Mock 테스트 코드 작성할 때
 
