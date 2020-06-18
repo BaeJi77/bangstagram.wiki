@@ -31,6 +31,7 @@ Spring Security `WebSecurityConfigure.java`에 접근할 URL `permitAll` 하지 
 
 
 ### REST API 에서 호출할 때
+**Example.**
 ```java
 public ResponseDto methodName(@RequestBody @Valid RequestDto requestDto,
            @AuthenticationPrincipal JwtAuthentication authentication) {
